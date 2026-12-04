@@ -1,0 +1,24 @@
+Subject: Please install our Family Emergency Toolkit
+
+I put our family emergency guide and offline tools in this repository:
+https://github.com/MnuCer/Family-Emergency-Guide
+
+Please install it before we need it.
+
+ANDROID
+1. Open the repository link and then the GitHub Pages app link in Chrome.
+2. Tap Install app when offered. If it is not offered, use Chrome menu > Add to Home screen.
+3. Open the installed app, visit the Plan, Waypoints, Navigator, Medical, Tire and Library pages, and allow requested location/motion permissions.
+4. Turn on Airplane Mode and confirm the app still opens.
+
+iPHONE
+1. Open the GitHub Pages app link in Safari, not Gmail's in-app browser.
+2. Tap Share > Add to Home Screen. Enable Open as Web App, then tap Add.
+3. Open the new icon, visit the major pages and allow requested permissions.
+4. Turn on Airplane Mode and confirm the app still opens.
+
+Also install offline maps in Organic Maps or OsmAnd and download Georgia and South Carolina. The emergency toolkit is cached locally after installation, but map data and reference libraries are separate downloads.
+
+The Emergency Receiver page explains phone FM limitations, NOAA frequencies, USB software-defined radio options and the hardware needed to use a retired phone with Meshtastic/LoRa.
+
+Please call me while installing so we can test it together and enter your waypoints.
