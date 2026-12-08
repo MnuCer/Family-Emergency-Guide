@@ -1,0 +1,1 @@
+Upload routes.html, radio.html, roles.html, and library.html to the repository root. These are standalone functional replacements and require no shared JavaScript or CSS files. Update the service-worker cache name afterward.
